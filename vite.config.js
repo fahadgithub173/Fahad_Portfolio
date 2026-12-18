@@ -1,1 +1,6 @@
-import r from '@vitejs/plugin-react';export default {base:'./',plugins:[r()]}
+import r from '@vitejs/plugin-react';
+
+export default {
+  base: '/Fahad_Portfolio/',
+  plugins: [r()]
+};
