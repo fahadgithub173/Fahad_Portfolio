@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+@media (min-width:1024px){html{font-size:clamp(16px,min(1.15vw,2.1vh),22px)}}
+body{@apply bg-[#050816] text-slate-200 font-sans antialiased}
+section{scroll-margin-top:72px}
+@layer components{.wrap{@apply w-full max-w-6xl mx-auto px-6 lg:max-w-[90%]}.glass{@apply rounded-xl border border-indigo-300/15 bg-white/[.04] backdrop-blur}.btn{@apply inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-medium transition hover:-translate-y-0.5}.pri{@apply bg-gradient-to-r from-blue-600 to-violet-600 text-white shadow-lg shadow-violet-600/30}.out{@apply border border-slate-400/60 hover:border-violet-400}.tag{@apply inline-block rounded bg-violet-500/15 px-3 py-1 text-xs font-semibold text-violet-300}}
+.float{animation:f 6s ease-in-out infinite}@keyframes f{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float{animation:none}}
